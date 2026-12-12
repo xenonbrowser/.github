@@ -7,7 +7,7 @@
 
 Xenon is a native WebKit browser for iPhone and iPad, built to give the page every pixel and to keep your browsing on your devices. It blocks ads and trackers on the device, and it treats the folded and unfolded iPhone Duo as two layouts of their own.
 
-No analytics, no accounts, no first-party ads and no dependency on Google services.
+No analytics, no first-party ads and no dependency on Google services. Xenon Sync is end-to-end encrypted: your bookmarks, history and tabs are encrypted on your devices before they leave them, so whoever runs the server, Xenon included, can't read them.
 
 ## Projects
 
